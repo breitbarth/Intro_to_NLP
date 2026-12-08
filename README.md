@@ -1,6 +1,6 @@
 # Introduction to Natural Language Processing
 
-**Stage: workshop notebooks and learning material.** Explore how text becomes numerical features and how a sentiment classifier is evaluated.
+Can a computer tell whether a reviewer liked a movie? This [workshop notebook](intro_to_nlp_workshop.ipynb) learns from reviews labeled positive or negative, then checks its guesses against more reviews.
 
 ## Process
 
